@@ -15,9 +15,5 @@ I hope to learn how to build innovative tech solutions that can make healthcare 
 
 ---
 
-##  Connect with Me
-- GitHub: https://github.com/your-username
-
----
 
  *Thanks for visiting my profile!*
